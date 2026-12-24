@@ -1,0 +1,9 @@
+build/
+.gradle/
+.mcreator/
+run/
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store

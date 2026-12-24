@@ -1,0 +1,13 @@
+main: net.mcreator.spudz.SpudzMod
+name: SPUDZ
+version: 1.0.0
+authors: [MCreator]
+bootstrapper: net.mcreator.spudz.SpudzModBootstrap
+website: https://mcreator.net
+api-version: 26.1
+
+commands:
+  spudz:
+    permission: spudz.spudz.use
+  start:
+    permission: spudz.start.use

@@ -1,0 +1,126 @@
+{
+  "mod_elements": [
+    {
+      "name": "SpudtrackStart",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "spudtrack_start",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/spudz/procedures/SpudtrackStartProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "SpudzSpawn",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "spudz_spawn",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/net/mcreator/spudz/procedures/SpudzSpawnProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "SpudzPlugin",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "spudz_plugin",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/spudz/custom/SpudzPlugin.java"
+        ]
+      }
+    },
+    {
+      "name": "SpudTrackerManager",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "spud_tracker_manager",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/spudz/custom/SpudTrackerManager.java"
+        ]
+      }
+    },
+    {
+      "name": "SpudzMerchantManager",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "spudz_merchant_manager",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/spudz/custom/SpudzMerchantManager.java"
+        ]
+      }
+    },
+    {
+      "name": "Spudz",
+      "type": "papercommand",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "spudz",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/spudz/commands/Spudz.java"
+        ]
+      }
+    },
+    {
+      "name": "Start",
+      "type": "papercommand",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "start",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/spudz/commands/Start.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/spudz/init/SpudzModProcedures.java",
+      "src/main/java/net/mcreator/spudz/init/SpudzModCommands.java",
+      "src/main/resources/paper-plugin.yml",
+      "src/main/java/net/mcreator/spudz/SpudzMod.java",
+      "src/main/java/net/mcreator/spudz/SpudzModBootstrap.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "spudz",
+    "modName": "SPUDZ",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "paper-26.1.2",
+    "modElementsPackage": "net.mcreator.spudz"
+  },
+  "mcreatorVersion": 202600351715
+}

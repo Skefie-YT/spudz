@@ -1,0 +1,12 @@
+{
+  "_fv": 92,
+  "_type": "papercommand",
+  "definition": {
+    "commandName": "spudz",
+    "description": "",
+    "usage": "",
+    "permission": "spudz.spudz.use",
+    "permissionMessage": "",
+    "argsxml": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"args_start\" deletable=\"false\" x=\"40\" y=\"40\"><next><block type=\"call_procedure\"><field name=\"procedure\">SpudzSpawn</field></block></next></block></xml>"
+  }
+}
